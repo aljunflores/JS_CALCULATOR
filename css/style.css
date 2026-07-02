@@ -20,7 +20,7 @@ label{
 .input-group{
     margin-bottom: 15px;
 }
-input[type="text"]{
+input[type="text"]{ 
     width:calc(100%-20px);
     border:1px solid #ccc;
     border-radius:5px;
